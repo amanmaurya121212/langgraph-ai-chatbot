@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+@theme {
+  --color-background: #0E1117;
+  --color-text: #FAFAFA;
+}
+
+body {
+  background-color: var(--color-background);
+  color: var(--color-text);
+  height: 100vh;
+  overflow: hidden;
+}

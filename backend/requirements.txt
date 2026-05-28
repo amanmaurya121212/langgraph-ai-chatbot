@@ -1,0 +1,23 @@
+# Core orchestration
+langgraph
+langgraph-checkpoint-sqlite
+
+# LangChain + Google Gemini
+langchain
+langchain-core
+langchain-community
+langchain-google-genai
+
+# Tools
+duckduckgo-search
+
+# API server
+fastapi
+uvicorn[standard]
+pydantic
+
+# Streamlit UI (alternative frontend)
+streamlit
+
+# Config
+python-dotenv
